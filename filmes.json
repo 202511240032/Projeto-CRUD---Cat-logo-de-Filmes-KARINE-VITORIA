@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nome": "Matrix",
+        "genero": "Ficção Científica",
+        "ano": "1999"
+    },
+    {
+        "id": 2,
+        "nome": "Titanic",
+        "genero": "Romance",
+        "ano": "1997"
+    }
+]

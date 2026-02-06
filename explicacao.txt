@@ -1,0 +1,16 @@
+TEMA ESCOLHIDO:
+Catálogo de Filmes
+
+DESCRIÇÃO DO SISTEMA:
+O sistema permite cadastrar, listar, consultar, atualizar e excluir filmes através de um menu no terminal.
+
+APLICAÇÃO DO CRUD:
+Create: cadastrar filmes
+Read: listar filmes e consultar por ID
+Update: atualizar dados de um filme
+Delete: remover filme
+
+ESTRUTURAS UTILIZADAS:
+- Lista para armazenar os filmes
+- Dicionário para representar cada filme
+- Arquivo JSON para salvar os dados
